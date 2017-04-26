@@ -4,6 +4,8 @@ The Fixed point Open Ocean Observatory network (FixO3) seeks to integrate Europe
 This wiki page extracts sections of the FixO3 handbook which collects the “best practices” in all phases of the system covering the entire infrastructural chain of data acquisition.
 Find out more Web: www.fixO3.eu Twitter: @fixO3Project FixO3 is a project financed by the European Commission through the 7th Framework Programme for Research, Grant Agreement 312463
 
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/Figure%201.2.1.jpeg)
+
 # 5: Quality control procedures and data correction
 
 ## 5.2: Data correction

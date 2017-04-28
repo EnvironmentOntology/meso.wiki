@@ -36,13 +36,13 @@ vessel are:
 * Check and replace if necessary:
 * * power related components (power line, batteries, solar panels, etc.)
   * cabling or connectors
-* * station telemetry modules (antennae, positioning systems, etc.)
-* * navigation lights, radar reflectors, etc.
-* * sensors (specific procedures regarding sensors in the following paragraph)
-* * broken or damaged parts and components
-* * mooring line rope or cable mooring line components
-* * shackle axis and tapered pins.
-* * mooring line anchoring system
+  * station telemetry modules (antennae, positioning systems, etc.)
+  * navigation lights, radar reflectors, etc.
+  * sensors (specific procedures regarding sensors in the following paragraph)
+  * broken or damaged parts and components
+  * mooring line rope or cable mooring line components
+  * shackle axis and tapered pins.
+  * mooring line anchoring system
 
 • Checking and testing the functionality of all the components and subsystems
 • Applying antifouling coatings on the parts in contact with seawater.
@@ -54,16 +54,16 @@ vessel are:
 Recommended maintenance procedures that can take place on site with an ROV (or
 divers in shallow areas) for seabed observatories:
 
-* * Data downloading with underwater wireless connection
-* * Visual inspection of the seabed stations
-* * Connection of replaced instruments or new instruments
-* * Connection of new battery packs
-* * Removal and deployment of associated autonomous instruments (OBSs,temperature loggers, landers, etc.)
-* * Complete check of the connection to shore by a communication between the ROV team onboard the ship and the onshore remote maintenance team
+  * Data downloading with underwater wireless connection
+  * Visual inspection of the seabed stations
+  * Connection of replaced instruments or new instruments
+  * Connection of new battery packs
+  * Removal and deployment of associated autonomous instruments (OBSs,temperature loggers, landers, etc.)
+  * Complete check of the connection to shore by a communication between the ROV team onboard the ship and the onshore remote maintenance team
 
 * Checking and testing the:
-* * release system of mooring lines and standalone nodes
-* * underwater communication systems (acoustic modems, inductive modems)
+  * release system of mooring lines and standalone nodes
+  * underwater communication systems (acoustic modems, inductive modems)
 
 * Applying antifouling and anti-corrosion coatings and anodes (discussed in greater extend in following paragraphs)
 
@@ -81,6 +81,7 @@ individual sensors), actuators and mobile systems, front end electronics and log
 each sensor has dedicated maintenance procedures, described in the manufacturer's
 manual, and many times demanding specific spare parts and equipment or it can be time
 consuming, so it can only be carried out on land.
+
 It is a good practice to have available a second set of serviced and calibrated sensors, so
 the ones operating in the field can be easily and swiftly replaced.
 General maintenance guidelines differ for sensors operating in the air and sensors operating
@@ -91,21 +92,21 @@ boats) and must be considered as underwater equipment.
 #### 2.1.3.1 Sensors operating in the air
 Most important recommended maintenance procedures are:
 
-• Applying antifouling and anti-corrosion coatings and anodes (discussed in greater
-• extend in following paragraphs and Appendix C)
-• Visual inspection
-• Data downloading
-• Cleaning
-• Replacement of broken parts
-• Servicing moving parts (e.g. anemometers)
-• Replacement of connectors and cables if necessary
-• Installing fresh batteries if necessary
-• Checking memory if necessary
-• Applying manufacturer's instructions and application notes
-• Checking sealing and replacement of O-rings if necessary
-• Leakage test (checking inside pressure of the housing when such system is
-• implemented)
-• Testing
+* Applying antifouling and anti-corrosion coatings and anodes (discussed in greater
+* extend in following paragraphs and Appendix C)
+* Visual inspection
+* Data downloading
+* Cleaning
+* Replacement of broken parts
+* Servicing moving parts (e.g. anemometers)
+* Replacement of connectors and cables if necessary
+* Installing fresh batteries if necessary
+* Checking memory if necessary
+* Applying manufacturer's instructions and application notes
+* Checking sealing and replacement of O-rings if necessary
+* Leakage test (checking inside pressure of the housing when such system is
+* implemented)
+* Testing
 
 #### 2.1.3.2 Instruments operating permanently underwater
 The maximum sensor life on the shelves should be considered before its deployment.
@@ -141,9 +142,9 @@ various types of coating and they are often combined with cathodic protection. C
 the most common methods used for the protection of materials in offshore environments and
 the most common standards of offshore coating are:
 
-• NORSOK M501-revision 5
-• ISO 12944-1998/2007
-• ISO 20340-2009
+* NORSOK M501-revision 5
+* ISO 12944-1998/2007
+* ISO 20340-2009
 
 Material coating used for FixO3 observatories must comply with one of these standards.
 These standards define critical parameters of the coating selection such as the type and
@@ -200,17 +201,17 @@ the housing of the instrument and the instrument frame must be protected from bi
 Passive solutions to housing protection are to be chosen among the following options which
 has shown to be the most effective:
 
-• Hull protection paint
-• Antifouling paints with active biocides such as copper compounds, copper oxides and
-• cobiocides chemicals
-• Non-stick coatings paints based on silicon or fluorinated polymers
-• Copper screen grid
-• The addition of active anti-fouling devices may be a good choice for essential
-• parameters in critical environment provided the time series of the active protection is
-• recorded in the same data management system as the measurement for further QC.
-• electromechanical biofouling protection devices
-• chlorination by electrolysis or bleach injection
-• UV radiation
+* Hull protection paint
+* Antifouling paints with active biocides such as copper compounds, copper oxides and
+* cobiocides chemicals
+* Non-stick coatings paints based on silicon or fluorinated polymers
+* Copper screen grid
+* The addition of active anti-fouling devices may be a good choice for essential
+* parameters in critical environment provided the time series of the active protection is
+* recorded in the same data management system as the measurement for further QC.
+* electromechanical biofouling protection devices
+* chlorination by electrolysis or bleach injection
+* UV radiation
 
 For solutions such as paints and biocides, it must be demonstrated that the quantities used
 does not disrupt the environment of the observatory. This includes hazardous effects in the
@@ -287,12 +288,12 @@ accessibility but also configuration changes of the sensors.
 While the sensor configuration depends on the observatory framework, recommended
 values are as follow:
 
-• A millisecond for seismic parameters
-• High frequency sequences for acoustics (ADCP, passive or active)
-• A fraction of hour for temperature, depth and salinity
-• A fraction of a day for pH and CO2 sensors
-• A fraction of a day for fluorometers
-• A few hours for nitrate sensors
+* A millisecond for seismic parameters
+* High frequency sequences for acoustics (ADCP, passive or active)
+* A fraction of hour for temperature, depth and salinity
+* A fraction of a day for pH and CO2 sensors
+* A fraction of a day for fluorometers
+* A few hours for nitrate sensors
 
 The choices of the sensor configuration must be stated in the deployment document. This
 should include a description of how the chosen configuration will take the appropriate
@@ -348,15 +349,15 @@ reference salinity of the water samples.
 
 Recommendations:
 
-• Sensors should be visually inspected prior to calibration.
-• Real-time monitoring of the conditions of the calibration bath can ensure the bath
-• stability and homogeneity at the calibration points.
-• Sensor handling and storage should follow the recommendations of the
-• manufacturer. Sensor calibration should be performed prior to and after the
-• deployment. The maximum period between two calibrations should not be more than one year.
-• Reference instrumentation should be regularly sent to the certified laboratories or to the manufacturer for calibration.
-• Calibration results should be accompanied by a declaration of uncertainty and information on reference material.
-• The calibration and the deployment history of the sensors should be available for traceability. In the long-term this will provide useful information on the sensor performance and will reduce the risk of failures.
+* Sensors should be visually inspected prior to calibration.
+* Real-time monitoring of the conditions of the calibration bath can ensure the bath
+* stability and homogeneity at the calibration points.
+* Sensor handling and storage should follow the recommendations of the
+* manufacturer. Sensor calibration should be performed prior to and after the
+* deployment. The maximum period between two calibrations should not be more than one year.
+* Reference instrumentation should be regularly sent to the certified laboratories or to the manufacturer for calibration.
+* Calibration results should be accompanied by a declaration of uncertainty and information on reference material.
+* The calibration and the deployment history of the sensors should be available for traceability. In the long-term this will provide useful information on the sensor performance and will reduce the risk of failures.
 
 **Chlorophyll calibration**
 
@@ -385,12 +386,12 @@ additional fluorescence channels, may be used to improve the fit.
 
 Recommendations:
 
-• Instruments should be cleaned and optically checked before calibration.
-• Instruments should be sent on a regular basis to reference calibration lab or manufacturer for maintenance. Storage and handling should follow manufacturer recommendations.
-• Calibration should take place in constant temperature. Instrumentation used should not cause background fluorescence.
-• The effect of light on measurements should be taken into account. Background light should be minimum. PAR and irradiance sensors are useful to correct such effect in the time series.
-• Keep trace of the procedure and information of reference materials used. The calibration coefficients and the variability of fluorescence to Chl-α ratio should for each sensor should be stored.
-• Linearity of the sensors over the measuring range should be verified.
+* Instruments should be cleaned and optically checked before calibration.
+* Instruments should be sent on a regular basis to reference calibration lab or manufacturer for maintenance. Storage and handling should follow manufacturer recommendations.
+* Calibration should take place in constant temperature. Instrumentation used should not cause background fluorescence.
+* The effect of light on measurements should be taken into account. Background light should be minimum. PAR and irradiance sensors are useful to correct such effect in the time series.
+* Keep trace of the procedure and information of reference materials used. The calibration coefficients and the variability of fluorescence to Chl-α ratio should for each sensor should be stored.
+* Linearity of the sensors over the measuring range should be verified.
 
 **Oxygen calibration**
 We address here two types of autonomous sensors for measuring dissolved oxygen,
@@ -422,16 +423,16 @@ temperature sensors be carefully calibrated before the oxygen calibration.
 
 Recommendations:
 
-• Only dedicated staff using specialized equipment should perform the DO calibration.
-• The accuracy of the reference measurements (e.g. Winkler titration) depends strongly on the operator. Inter calibration experiments should be performed to eliminate that factor.
-• Sensors should be visually inspected prior to calibration.
-• The calibration facility should be monitored in real-time to ensure homogeneity and stability at the calibration points.
-• Sufficient time should be given to the calibration facility to settle at the calibration
+* Only dedicated staff using specialized equipment should perform the DO calibration.
+* The accuracy of the reference measurements (e.g. Winkler titration) depends strongly on the operator. Inter calibration experiments should be performed to eliminate that factor.
+* Sensors should be visually inspected prior to calibration.
+* The calibration facility should be monitored in real-time to ensure homogeneity and stability at the calibration points.
+* Sufficient time should be given to the calibration facility to settle at the calibration
 points.
-• Instrumentation should be handled and stored according to manufacturer recommendations. Detailed logbooks of calibration experiments should be archived for traceability.
-• If temperature-conductivity sensors are used to monitor the state of the calibrating
+* Instrumentation should be handled and stored according to manufacturer recommendations. Detailed logbooks of calibration experiments should be archived for traceability.
+* If temperature-conductivity sensors are used to monitor the state of the calibrating
 facility, they should have been carefully calibrated.
-• Calibration results should be accompanied by a declaration of uncertainty and
+* Calibration results should be accompanied by a declaration of uncertainty and
 information on reference material.
 
 Earp, A., Hanson, C. E., Ralph, P. J., Brando, V. E., Allen, S., Baird, M., Clemenson, L.,
@@ -456,14 +457,14 @@ Table 2.4.3.1a: SeaFET pH sensor calibration tests
 
 Recommendations:
 
-• Validation of the sensor should be done with special care of the probe. Special equipment may be needed to keep the probe wet and protected when the protective cap is not on during calibration. 
-• Only dedicated staff using specialized equipment should perform the calibration. However, validation of the sensor should be done in the lab with a known solution.
-• The accuracy of the reference measurements depends strongly on the operator. Special attention should be taken with measuring the temperature and applying the correction factors.
-• Sensors should be visually inspected prior to calibration. For instance, chemical sensors need to be checked for water flow across the sensor.
-• The calibration should be done to avoid extended length of storage time prior to deployment.
-• The sensor should be stored between calibrations according to the manufacturer's recommendation and FixO3 documents. For instance, in order to avoid gel depletion, the probe needs to be stored in a wet cap containing seawater.
-• Instrumentation should be handled and stored according to manufacturer recommendations. Detailed logbooks of calibration experiments should be archived for traceability.
-• Calibration results should be accompanied by a declaration of uncertainty and
+* Validation of the sensor should be done with special care of the probe. Special equipment may be needed to keep the probe wet and protected when the protective cap is not on during calibration. 
+* Only dedicated staff using specialized equipment should perform the calibration. However, validation of the sensor should be done in the lab with a known solution.
+* The accuracy of the reference measurements depends strongly on the operator. Special attention should be taken with measuring the temperature and applying the correction factors.
+* Sensors should be visually inspected prior to calibration. For instance, chemical sensors need to be checked for water flow across the sensor.
+* The calibration should be done to avoid extended length of storage time prior to deployment.
+* The sensor should be stored between calibrations according to the manufacturer's recommendation and FixO3 documents. For instance, in order to avoid gel depletion, the probe needs to be stored in a wet cap containing seawater.
+* Instrumentation should be handled and stored according to manufacturer recommendations. Detailed logbooks of calibration experiments should be archived for traceability.
+* Calibration results should be accompanied by a declaration of uncertainty and
 information on reference material.
 
 **Nitrate calibration**
@@ -479,11 +480,11 @@ dots) of 0±2 μM for Milli-Q DIW.
 
 Recommendations:
 
-• The accuracy of the reference measurements depends strongly on the operator. Inter calibration experiments should be performed to eliminate that factor.
-• Sensors should be visually inspected prior to calibration. The optical windows should be clear and clean.
-• The sensor should be stored between calibrations according to the manufacturer's recommendation.
-• Instrumentation should be handled and stored according to manufacturer recommendations. Detailed logbooks of calibration experiments should be archived for traceability.
-• Calibration results should be accompanied by a declaration of uncertainty and
+* The accuracy of the reference measurements depends strongly on the operator. Inter calibration experiments should be performed to eliminate that factor.
+* Sensors should be visually inspected prior to calibration. The optical windows should be clear and clean.
+* The sensor should be stored between calibrations according to the manufacturer's recommendation.
+* Instrumentation should be handled and stored according to manufacturer recommendations. Detailed logbooks of calibration experiments should be archived for traceability.
+* Calibration results should be accompanied by a declaration of uncertainty and
 information on reference material.
 
 ![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Figure%202.4.3.1%20a.jpeg)
@@ -637,7 +638,7 @@ than the other technologies.
 
 Table 2.4.3.2a pCO 2 Instruments used during the Koljo Fjord inter-comparison study
 ![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Table%202.4.3.2a.jpg)
-* Cu tape normally used in other deployments for antifouling protectio
+*Cu tape normally used in other deployments for antifouling protectio
 
 ![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Fig.2.4.3.2a.jpeg)
 Fig.2.4.3.2a. The FixO node with the sensors after assembling.
@@ -705,6 +706,7 @@ level correction) in order to correct drifts and to qualify dataset. For physica
 temperature, conductivity and currents), a first review has been presented in 2005 with all
 Q/C procedures by Kartensen et al. 2005 (ANIMATE report). These procedures are still
 relevant and should be used as best practices for mooring sites.
+
 In this paragraph, we focus essentially on correction methods that should be applied for
 biogeochemical essential climate variables recently implemented in observing system as
 FixO3 (oxygen, nitrate, pH, pCO2). The advantage of fixed stations versus Argo floats and

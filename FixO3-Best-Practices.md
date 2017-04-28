@@ -34,7 +34,7 @@ vessel are:
 * Cleaning the station housing and external components
 * Replace by the spare platform or
 * Check and replace if necessary:
-* * power related components (power line, batteries, solar panels, etc.)
+  * power related components (power line, batteries, solar panels, etc.)
   * cabling or connectors
   * station telemetry modules (antennae, positioning systems, etc.)
   * navigation lights, radar reflectors, etc.

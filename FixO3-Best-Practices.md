@@ -506,14 +506,14 @@ gas = pCO2 .
 
 For aquatic in situ measurements of pCO2 , four main detection principles have been used:
 
-1. Infrared (NDIR): based on the equilibration of CO 2 gas dissolved in water through a
+1. Infrared (NDIR): based on the equilibration of CO2 gas dissolved in water through a
 gas permeable membrane to an inner air-filled, pumped gas-circuit of the analyzer,
-where the CO 2 concentration is measured optically using non-dispersive infrared
+where the CO2 concentration is measured optically using non-dispersive infrared
 absorption spectrometry. These sensors often have scrubber that occasionally can
-remove CO 2 . This gives the possibility of obtaining an internal 0 CO 2 reading to
-compensate for detector drift. It also leads to that these sensors consume CO 2
+remove CO2 . This gives the possibility of obtaining an internal 0 CO2 reading to
+compensate for detector drift. It also leads to that these sensors consume CO2
 which implies that good water circulation should be maintained in front of the
-membrane. Manufacturers of these sensors include: HydroCTM/CO 2 , CONTROS
+membrane. Manufacturers of these sensors include: HydroCTM/CO2 , CONTROS
 Systems & Solutions GmbH, www.contros.eu and CO2-ProTM, PSI, www.pro-
 oceanus.com.
 
@@ -522,25 +522,25 @@ indicator solution, which is equilibrated with ambient seawater pCO 2 through a 
 permeable membrane. These sensors have to be equipped with a reagent that has
 to be renewed in-between deployments. SAMI pCO2 from www.sunburstsensors.com manufactures these sensor.
 
-3. Foil based optode: CO 2 gas diffuses from the surrounding water into the
+3. Foil based optode: CO2 gas diffuses from the surrounding water into the
 hydrophobic (only gas can pass) pH sensing indicator, where as a consequence the
-pH is modified. The magnitude of pH change is correlated to the pCO 2 level outside
+pH is modified. The magnitude of pH change is correlated to the pCO2 level outside
 the membrane. The embedded DLR (Dual Lifetime Referencing) material exhibits a
 pH dependent fluorescence change, which is detected as a phase shift value of
 returning modulated red light. These sensor foils cannot be used in sulfidic waters
-(presence of H 2 S) and should always be kept wet during transport and storage.
+(presence of H2S) and should always be kept wet during transport and storage.
 Aanderaa Data Instruments (www.aanderaa.no) manufacturers and sells these type
 of sensors.
 
-4. ISFET based sensor: The principle of pCO 2 measurement using ISFET-pH
+4. ISFET based sensor: The principle of pCO2 measurement using ISFET-pH
 technology is as follows: Both the ISFET-pH electrode and the Cl-ISE reference
 electrode of the pH sensor are sealed in a unit with a gas permeable membrane,
-CO 2 diffuses through, whose inside is filled with an inner electrolyte solution that
-contains a NaCl solution. The pH sensor can measure changes in pCO 2 from
-changes in the pH of the inner solution, which is caused by penetration of CO 2
+CO2 diffuses through, whose inside is filled with an inner electrolyte solution that
+contains a NaCl solution. The pH sensor can measure changes in pCO2 from
+changes in the pH of the inner solution, which is caused by penetration of CO2
 through the membrane. These sensors are not yet commercially available.
 
-5. Solid-state electrolyte cell: Measures partial pressure of CO 2 gas in a gas mixture,
+5. Solid-state electrolyte cell: Measures partial pressure of CO2 gas in a gas mixture,
 which is equilibrated with the water outside the gas permeable membrane.
 Detection is based on solid-state electrolyte cell. This is a relatively new technology
 that is in development by e.g. http://www.franatech.com/index.html.
@@ -553,13 +553,13 @@ pCO2 . All sensors are affected by temperature changes therefore for sensors to 
 the calibrations should be done at multiple temperatures. The gas bubbling method is
 relatively robust but since it takes long time for the bubbled seawater to reach equilibrium
 these calibrations can take many days. If reference sensors could be included in the
-calibrations system, just like it is done in some of the O 2 calibration facilities, the calibration
+calibrations system, just like it is done in some of the O2 calibration facilities, the calibration
 procedures could be speeded up considerably. There are on-going trials to use Cavity Ring-
 Down Spectroscopy instruments normally used in atmospheric measurements as a
 reference during calibrations.
 
 Another calibration method is based on changing the pH. A small pH change will lead to a
-significant change in pCO 2 which can be calculated with CO2sys and used as a reference
+significant change in pCO2 which can be calculated with CO2sys and used as a reference
 point. Difficulties with this method is again the time for equilibration, the risk of contamination
 from the atmosphere and that the pH determination will have to be very accurate.
 
@@ -580,19 +580,19 @@ during 30min).
 It is recommended to calibrate the sensor previous to a deployment using a CTD cast. The
 nitrate sensor can be set in continuous mode at the frame and record values internally for
 the trial duration. Measurements should be calibrated against Total Oxidised Nitrogen
-measurements (TON = NO 3- + NO 2- ) from the Niskin bottles sampled at various discrete
+measurements (TON = NO3- + NO2-) from the Niskin bottles sampled at various discrete
 depths, according to the deployment depths. For PAP1 observatory, typical calibration
 depths are 5, 10, 20, 30, 40, 50, 60, 80, 100, 150 and 200 m.
 Configuration of the sensor involves the sampling mode and rate and logging options. The
 values should consider the duration of the deployment and the life of the battery that is used
 to power the sensor.
 
-**CO 2 calibration and configuration, FixO3 pCO 2 sensor inter-comparisons**
-One goal in FixO3 is to perform a longer deep-water pCO 2 sensor inter-comparison of the
-two technologies, pCO 2 optodes and ISFET based sensors, that can handle high pressure
+**CO2 calibration and configuration, FixO3 pCO2 sensor inter-comparisons**
+One goal in FixO3 is to perform a longer deep-water pCO2 sensor inter-comparison of the
+two technologies, pCO2 optodes and ISFET based sensors, that can handle high pressure
 without special modifications. This work was started in June 2016 by deploying a mooring, at
 2500 m at the IFREMER Antares site. This mooring carried an Aanderaa SeaGuard multi-
-sensor platform with a pCO 2 optode included, and two ISFET based pCO 2 sensors from
+sensor platform with a pCO2 optode included, and two ISFET based pCO2 sensors from
 Tokyo University.
 
 Before this deep-water deployment a pre-evaluation was carried out in the form of a two-
@@ -602,21 +602,21 @@ operated since 2011 by the University of Gothenburg, on the West Coast of Sweden
 any technologies that are limited to deployments from surface platforms (buoys and land
 based stations).
 
-Overall the deployment included 14 different pH and pCO 2 sensors. The table below lists
-and compares the pCO 2 sensors that took part in this test. In the figure below the mooring
+Overall the deployment included 14 different pH and pCO2 sensors. The table below lists
+and compares the pCO2 sensors that took part in this test. In the figure below the mooring
 frame that carried the sensors is described and further below some examples of results are
 given. A detailed report comparing the different sensors with reference data is available as a
 separate FixO3 report (contact Anders Tengberg, anderste@chem.gu.se).
 
-To summarize the test for the pCO 2 sensors, there was important fouling of the frame at the
+To summarize the test for the pCO2 sensors, there was important fouling of the frame at the
 end of the deployment, which affected the sensors that were not equipped with antifouling
 protection. Due to power cuts there was gaps in the data from some of the more power
 hungry sensors that were dependent on power from land. Before fouling affected the
 sensors they all displayed similar relative variations in this dynamic environment with natural
-pCO 2 oscillations from about 200-500 μatm (se data examples below).
+pCO2 oscillations from about 200-500 μatm (see data examples below).
 
 None of the sensors was consistently agreeing with the reference data that was obtained
-from frequent water samples during the deployment (se data examples below). Therefore, it
+from frequent water samples during the deployment (see data examples below). Therefore, it
 is not possible to judge which sensor(s) were the most accurate in absolute terms. The NDIR
 based sensors had better initial calibrations but when the Optodes and ISFET sensors
 where adjusted with the first reference value they gave similar dynamic changes and noise
@@ -633,21 +633,21 @@ makes them challenging to use in applications where a fast response is required 
 profiling).
 
 Power consumption can be a serious impediment to longer deployments if reliable land
-power is not available. The pCO 2 and ISFET sensors consume about 100 times less power
+power is not available. The pCO2 and ISFET sensors consume about 100 times less power
 than the other technologies.
 
 Table 2.4.3.2a pCO 2 Instruments used during the Koljo Fjord inter-comparison study
 ![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Table%202.4.3.2a.jpg)
-*Cu tape normally used in other deployments for antifouling protectio
+*Cu tape normally used in other deployments for antifouling protection
 
 ![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Fig.2.4.3.2a.jpeg)
 Fig.2.4.3.2a. The FixO node with the sensors after assembling.
 
 ![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Fig.2.4.3.2b.jpeg)
-Fig.2.4.3.2b. Overview of pCO 2 data recorded with CONTROS HydroCTM.
+Fig.2.4.3.2b. Overview of pCO2 data recorded with CONTROS HydroCTM.
 
 ![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Fig.2.4.3.2c.jpeg)
-Fig.2.4.3.2c. Overview of pCO 2 data recorded with Aanderaa pCO 2 optodes. The insert is a blow-up of data from
+Fig.2.4.3.2c. Overview of pCO2 data recorded with Aanderaa pCO2 optodes. The insert is a blow-up of data from
 the first part of the measurement campaign.
 
 

@@ -4,6 +4,7 @@ The Fixed point Open Ocean Observatory network (FixO3) seeks to integrate Europe
 This wiki page extracts sections of the FixO3 handbook which collects the “best practices” in all phases of the system covering the entire infrastructural chain of data acquisition.
 Find out more Web: www.fixO3.eu Twitter: @fixO3Project FixO3 is a project financed by the European Commission through the 7th Framework Programme for Research, Grant Agreement 312463
 
+# FixO3 Handbook The Fixed point Open Ocean Observatories
 
 ![](https://github.com/EnvironmentOntology/meso/blob/master/images/Handbook%20of%20best%20practices.jpg)
 
@@ -28,12 +29,12 @@ planned beforehand, especially if a ship and its crew are involved in the operat
 Recommended maintenance procedures than can take place on board the maintenance
 vessel are:
 
-• Visual inspection of the buoy or station hull and external housing for damage
-• Data downloading from the instruments internal memory
-• Cleaning the station housing and external components
-• Replace by the spare platform or
-• Check and replace if necessary:
-* power related components (power line, batteries, solar panels, etc.)
+* Visual inspection of the buoy or station hull and external housing for damage
+* Data downloading from the instruments internal memory
+* Cleaning the station housing and external components
+* Replace by the spare platform or
+* Check and replace if necessary:
+* * power related components (power line, batteries, solar panels, etc.)
 * cabling or connectors
 * station telemetry modules (antennae, positioning systems, etc.)
 * navigation lights, radar reflectors, etc.

@@ -44,12 +44,11 @@ vessel are:
   * shackle axis and tapered pins.
   * mooring line anchoring system
 
-• Checking and testing the functionality of all the components and subsystems
-• Applying antifouling coatings on the parts in contact with seawater.
-• Visual inspection of the mooring line for damage
-• Cleaning the underwater components from shells and algae
-• Check the free movement of each swivel around its head. If any swivel head sticks it must be replaced.
-
+* Checking and testing the functionality of all the components and subsystems
+* Applying antifouling coatings on the parts in contact with seawater.
+* Visual inspection of the mooring line for damage
+* Cleaning the underwater components from shells and algae
+* Check the free movement of each swivel around its head. If any swivel head sticks it must be replaced.
 
 Recommended maintenance procedures that can take place on site with an ROV (or
 divers in shallow areas) for seabed observatories:

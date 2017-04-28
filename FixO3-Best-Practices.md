@@ -4,7 +4,52 @@ The Fixed point Open Ocean Observatory network (FixO3) seeks to integrate Europe
 This wiki page extracts sections of the FixO3 handbook which collects the “best practices” in all phases of the system covering the entire infrastructural chain of data acquisition.
 Find out more Web: www.fixO3.eu Twitter: @fixO3Project FixO3 is a project financed by the European Commission through the 7th Framework Programme for Research, Grant Agreement 312463
 
-# 5: Quality control procedures and data correction
+# 5: Quality control procedures and data correction (CNRS,GEOMAR)
+
+The primary objective of any ocean observing infrastructure is the acquisition of sensor data
+which in turn is used to provide information about relevant ocean variables (e.g. salinity,
+alkalinity, particulate organic matter, Chlorophyll-a concentration) for ocean system
+understanding as well as for monitoring. The data that is delivered by a sensor requires
+certain procedures for its conversion into an ocean variable. The procedures must consider
+two basic expectations:
+
+* Quality control according to defined standards (or alternatively proper documentation
+of new standards)
+* Quantification of data quality (e.g. standard error, error distribution)
+
+Only if both expectations are addressed the derived variables can be used to quantify,
+describe and assess the oceanic environment. Moreover, any use of data within a network
+approach, that is merging information from one infrastructure with observations of other
+networks, requires the two data quality procedures to be applied. For example, a chlorophyll-
+a observation from a glider that surveys the waters around a FixO3 mooring can only be
+merged with the single depth mooring data if the parameter “Chlorophyll-a” derived from
+sensor data at the mooring is similar to the “Chlorophyll-a” derived from a maybe very
+different sensor data that comes from the glider. In order to protocol the quality control we
+follow the OceanSITES recommendations outlined in the “OceanSITES User’s Manual”
+available from their website(www.oceansites.org).
+
+Similar processes of quality control are used by other disciplines of ocean science active in
+FixO3. The principles presented in this chapter are similar and under implementation by
+projects such as EMODNET and SeaDataNet. EMSO is supporting these processes.
+
+## 5.1. Quality control
+
+### 5.1.1 Quality flag
+For quality control flagging the concept as being worked out by the Data management team
+of the international OceanSITES initiative is applied (table below).
+
+Table 5.1.1a OceanSites quality flags signification
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_5/Table%205.1.1a.jpg)
+
+### 5.1.2 Processing level
+Based on the OceanSITES User’s Manual the quality control and other processing
+procedures applied to all the measurement of a variable must also be set and protocolled as
+a value in the data structure. string values (in the ‘Meaning’ column) are used as an overall
+indicator (i.e. one summarizing all measurements) in the attributes of each variable in the
+processing level attribute.
+
+Table 5.1.1a Processing level codes
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_5/Table%205.1.1a%20Processing%20level%20codes.jpg)
 
 ## 5.2: Data correction
 The objective here is to address the most common data qualification methods used for
@@ -23,6 +68,8 @@ the use of climatology dataset near the fixed stations is also possible under st
 conditions (e.g. deep waters, no mixing zone, and low concentration level).
 
 Table 5.2a Sensors capacity in the FixO3 stations network
+
+
 
 ### 5.2.1 Oxygen data correction
 Today, thanks to the Argo community efforts, oxygen qualification from optical sensors

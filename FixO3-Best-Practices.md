@@ -35,7 +35,7 @@ vessel are:
 * Replace by the spare platform or
 * Check and replace if necessary:
 * * power related components (power line, batteries, solar panels, etc.)
-* * cabling or connectors
+  * cabling or connectors
 * * station telemetry modules (antennae, positioning systems, etc.)
 * * navigation lights, radar reflectors, etc.
 * * sensors (specific procedures regarding sensors in the following paragraph)

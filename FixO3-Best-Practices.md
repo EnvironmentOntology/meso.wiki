@@ -4,6 +4,651 @@ The Fixed point Open Ocean Observatory network (FixO3) seeks to integrate Europe
 This wiki page extracts sections of the FixO3 handbook which collects the “best practices” in all phases of the system covering the entire infrastructural chain of data acquisition.
 Find out more Web: www.fixO3.eu Twitter: @fixO3Project FixO3 is a project financed by the European Commission through the 7th Framework Programme for Research, Grant Agreement 312463
 
+
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/Handbook%20of%20best%20practices.jpg)
+
+# 2. Pre-Deployment procedures (NOC, HCMR, CNRS, UPC)
+## 2.1 Maintenance
+Maintenance plays a critical part in building a successful network of ocean platforms, and
+requires careful planning, correct use of resources, that include not only highly qualified
+personnel, specialized equipment, but also, many times, utilization of costly ship time.
+Specific characteristics referring both to local conditions and equipment requirements have
+to be taken into account.
+Platform maintenance procedures can be split into those that can be carried out on site, and
+those that can be carried out on land. Rationale for choosing one of these methods and the
+respective limitations will be discussed in the next paragraphs.
+
+### 2.1.1 Maintenance on site
+Although carrying out maintenance on site has the obvious advantage that the instrument
+array can be re-deployed almost immediately, it is limited by both the facilities available and
+the extent of maintenance procedures that can be offered, but also the strict time limitations
+related to possibly involved ship-time, weather conditions etc. Thus, any on-site
+33maintenance procedure, periodicity, and means involved has to be carefully defined and
+planned beforehand, especially if a ship and its crew are involved in the operation.
+Recommended maintenance procedures than can take place on board the maintenance
+vessel are:
+
+• Visual inspection of the buoy or station hull and external housing for damage
+• Data downloading from the instruments internal memory
+• Cleaning the station housing and external components
+• Replace by the spare platform or
+• Check and replace if necessary:
+* power related components (power line, batteries, solar panels, etc.)
+* cabling or connectors
+* station telemetry modules (antennae, positioning systems, etc.)
+* navigation lights, radar reflectors, etc.
+* sensors (specific procedures regarding sensors in the following paragraph)
+* broken or damaged parts and components
+* mooring line rope or cable mooring line components
+* shackle axis and tapered pins.
+* mooring line anchoring system
+
+• Checking and testing the functionality of all the components and subsystems
+• Applying antifouling coatings on the parts in contact with seawater.
+• Visual inspection of the mooring line for damage
+• Cleaning the underwater components from shells and algae
+• Check the free movement of each swivel around its head. If any swivel head sticks it must be replaced.
+
+
+Recommended maintenance procedures that can take place on site with an ROV (or
+divers in shallow areas) for seabed observatories:
+
+* Data downloading with underwater wireless connection
+* Visual inspection of the seabed stations
+* Connection of replaced instruments or new instruments
+* Connection of new battery packs
+* Removal and deployment of associated autonomous instruments (OBSs,temperature loggers, landers, etc.)
+* Complete check of the connection to shore by a communication between the ROV team onboard the ship and the onshore remote maintenance team
+
+• Checking and testing the:
+* release system of mooring lines and standalone nodes
+* underwater communication systems (acoustic modems, inductive modems)
+
+• Applying antifouling and anti-corrosion coatings and anodes (discussed in greater extend in following paragraphs)
+
+### 2.1.2 Maintenance on land
+Station recovery and subsequent maintenance procedures carried out on land have the
+obvious disadvantage of instrument downtime, and possibly a second ship involvement for
+re-deployment, but they provide for ample time and facilities to carry out detailed work,
+maintenance and calibration, that would not be possible on site. The concept of long term
+monitoring of Eulerian observatories requires the management of spare components and
+spare sensors following the calibration protocols. It has the advantage to avoid a ship waiting forinstrument repair onboard, and the need to bring all experts onboard. Furthermore, new components and upgrades can be installed and all the modules can be tested in detail.
+
+### 2.1.3 Instrument maintenance
+Components that would benefit from maintenance on land are instruments (sometimes
+individual sensors), actuators and mobile systems, front end electronics and loggers. Since
+each sensor has dedicated maintenance procedures, described in the manufacturer's
+manual, and many times demanding specific spare parts and equipment or it can be time
+consuming, so it can only be carried out on land.
+It is a good practice to have available a second set of serviced and calibrated sensors, so
+the ones operating in the field can be easily and swiftly replaced.
+General maintenance guidelines differ for sensors operating in the air and sensors operating
+underwater. But when robustness is concerned, all FixO3 equipment will also be possibly
+submerged by seawater during their lifetime (storms, transfer for maintenance from small
+boats) and must be considered as underwater equipment.
+
+#### 2.1.3.1 Sensors operating in the air
+Most important recommended maintenance procedures are:
+
+• Applying antifouling and anti-corrosion coatings and anodes (discussed in greater
+• extend in following paragraphs and Appendix C)
+• Visual inspection
+• Data downloading
+• Cleaning
+• Replacement of broken parts
+• Servicing moving parts (e.g. anemometers)
+• Replacement of connectors and cables if necessary
+• Installing fresh batteries if necessary
+• Checking memory if necessary
+• Applying manufacturer's instructions and application notes
+• Checking sealing and replacement of O-rings if necessary
+• Leakage test (checking inside pressure of the housing when such system is
+• implemented)
+• Testing
+
+#### 2.1.3.2 Instruments operating permanently underwater
+The maximum sensor life on the shelves should be considered before its deployment.
+Servicing of the sensors should be made so the sensor doesn’t stay stored longer than
+recommended. For example, nitrate sensors need to be store with a wet cap protecting the
+probe. However, once the small volume of liquid in the wet cap has reached equilibrium of
+ionic transfer the depletion of gel is lessened. Thus, the sensor values may start drifting
+sooner than expected during long term deployments.
+The general procedures are valid and for the sensors operating inside the seawater, but in
+this case it is strongly recommend performing a leakage test. Especially for the sensors
+operating attached on a mooring line or a bottom frame a pressure test should be performed
+if possible. The majority of underwater sensors are sensitive to biofouling and their data are
+significantly affected usually weeks or even days after the field deployment. The techniques and 
+materials for the removal of fouling are usually described in the sensor manual and should be included in the maintenance procedures. A summary of those procedures, for the main categories of oceanographic sensors, is presented in the table below.
+
+Table 2.1.3.2a: Maintenance procedures for oceanic sensors with cleaning methods
+
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Table%202.1.3.2a.jpg)
+
+## 2.2 Corrosion prevention
+FixO 3 standards requires that all the biofouling and corrosion protection methods will be
+completely presented and detailed in the Deployment document. This will include the
+estimate of the degree of protection of all parts of the observatory and sensors as well as a
+description of the systems that are not protected and the expected consequences. The
+descriptions must be compared with examples of in-situ tests and previous deployment
+experiences of the observatory or other observatories or submitted to corrosion experts (see Appendix C).
+
+The environment of FixO3 observatories is one of the most corrosive environments on Earth.
+Unprotected steel structures continuously immersed for such long periods show corrosion
+rates of 100 - 200μm per year. This factor must be considered throughout the design of the
+observatory since a bad choice of materials could accelerate corrosion rates. There are
+various types of coating and they are often combined with cathodic protection. Coatings are
+the most common methods used for the protection of materials in offshore environments and
+the most common standards of offshore coating are:
+
+• NORSOK M501-revision 5
+• ISO 12944-1998/2007
+• ISO 20340-2009
+
+Material coating used for FixO3 observatories must comply with one of these standards.
+These standards define critical parameters of the coating selection such as the type and
+condition of the substrate, the environment and possible additional stresses, the surface
+preparation, the quality of the coatings, the selection of the coatings and the quality control
+of the substrate. For atmospheric zones it is important to select UV durable topcoats. Non-
+corrosive materials are strongly recommended instead of steel to improve the quality of the
+system such as Titanium and plastic. The use of composite materials with marine references
+is recommended.
+
+The right choice of these materials apply to every element of the observatory including the
+structure, the connectors, the mechanical interfaces, the cables.... These elements must be
+carefully isolated to prevent corrosion and electrolysis. (see more details in Appendix C. The
+deployment document must specify all materials used in each of the parts of the system and
+any corrosion protection system of steel if these cannot be avoided.
+
+## 2.3 Biofouling prevention
+Sensor protection from biofouling must be done with special care since it directly affects the
+area of measurement. This is especially important for optical sensors, membrane sensors
+and electrochemical sensors for which the interface between the measurement medium and
+the sensor sensitivity area must remain intact.
+Biofouling is a limiting factor in data acquisition at ocean observatories, especially during
+long term deployments. Figure 2.3 a shows an irradiance sensor after a one-year
+deployment during which the bioshutter broke.
+
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Figure%202.3%20a.jpeg)
+
+Figure 2.3 a: Irradiance sensor after a one-year deployment during which the bioshutter broke.
+
+Biofouling disrupts sensors in short-medium time (down to a few days) and therefore it
+quickly affects the quality of their data. Typically, bio-fouling creates a shift in the
+measurements that is particularly important for long term observations, shallow waters and
+near shore observatories. The appropriate techniques must be used according to the
+location of the observatory and the duration of the deployment. FixO3 observatories should
+ideally use proven solutions for sensor housing and sensing areas that could provide
+protection from biofouling while not interfering with the measurements.
+The protection must not affect the measurement or the environment while staying within the
+specifications of the observatory. For example, in order to endure the entire deployment, it
+should not consume too much energy and be reliable to aggressive conditions such as
+corrosion, sediments, hydrostatic pressure.... Today, the frequently used techniques are volumetric techniques such as bleaching or chlorine generation by seawater electrolysis and
+copper tape. Volumetric techniques act on small volumes surrounding the sensor area.
+Surface techniques on the sensing area are also possible and include wipers, copper
+shutter, water jets, ultrasonic sound, chlorine production.
+
+Because observatories often look for limited cost, low power and easy to install on existing
+instruments solutions, other solutions that respond to the FixO3 requirements will be
+accepted if they are tested in the laboratory as well as in-situ where they are exposed to
+more harsh conditions. The time between maintenance is often directed by the biofouling
+protection, it is probably good for FixO3 policy to promote more efforts to adapt the most
+suited antifouling method to each sensor, and spend some budget for this aim.
+
+Since bio-fouling may alter the oxygen, fluorescence and other measurements of the water,
+the housing of the instrument and the instrument frame must be protected from bio-fouling.
+Passive solutions to housing protection are to be chosen among the following options which
+has shown to be the most effective:
+
+• Hull protection paint
+• Antifouling paints with active biocides such as copper compounds, copper oxides and
+• cobiocides chemicals
+• Non-stick coatings paints based on silicon or fluorinated polymers
+• Copper screen grid
+• The addition of active anti-fouling devices may be a good choice for essential
+• parameters in critical environment provided the time series of the active protection is
+• recorded in the same data management system as the measurement for further QC.
+• electromechanical biofouling protection devices
+• chlorination by electrolysis or bleach injection
+• UV radiation
+
+For solutions such as paints and biocides, it must be demonstrated that the quantities used
+does not disrupt the environment of the observatory. This includes hazardous effects in the
+environment and interferences with the measurements. Among these solutions it is important
+to consider the high power consumption of electromechanical devices since they could have
+a strong impact on the duration of the observatory. Also, the non-stick coating solutions are
+usually biocide-free but they require of currents to remove the fouling, thus they are not
+appropriate for all locations of observatories.
+
+FixO3 standards require a solution that protects the sensitivity of the sensor for the duration
+of the deployment. Passive biofouling prevention methods and active one are
+complementary in many cases.
+
+## 2.4 Sensors configuration/Installation
+
+### 2.4.1 Observatory payloads
+The fixO3 observatories must include various elements allowing to successfully achieve their
+mission. They must carry sensors to allow measuring the chosen parameters for the specific
+location and power supply for the duration of the deployment. Additionally, depending on the
+type of the observatory, they can include meteorological payloads or data transmission
+systems for (quasi-)real data. Standardised payloads for all platforms is hard to achieve
+without the consideration of their goals and characteristics. The design should be optimized
+for each particular location and goals.
+
+#### 2.4.1.1 Meteorological payload
+Meteorological payloads could be added to observatories with sea-surface access. These for
+instance, do not necessarily include bottom observatories. Meteorological payloads should
+measure parameters at the water-atmosphere surface such as temperature, humidity, air
+pressure, wind and position. Since these sensors are exposed to harsh conditions, they are
+vulnerable and they must be replicated when possible. It is recommended that these
+measurements are transmitted in quasi-real time as a feedback of the conditions of the
+observatory. Meteorological payload must be installed separately from the science payload
+in order to preserve the reliability of the other payload.
+
+#### 2.4.1.2 Oceanographic payload
+Oceanographic payload must respond to the science scope of the observatory. The
+observatory must always include sensors to measure basic parameters such as
+temperature, salinity and pH. Other sensors may include pCO2, oxygen sensors, cameras,
+fluorometer, plankton sensors, nitrate... All the parameters that the observatory intended to
+measure must be described in the Deployment document as well as the sensors that are
+used for this purpose. This description must include an estimate of the accuracy of these
+measurements and how the chosen sensors respond to these specifications. A description
+of the characteristics of various instruments will be provided by FixO3 to facilitate the choice
+of the sensors.
+
+#### 2.4.1.3 Seabed based observatories modules
+A scientifically powerful component of the seabed based observatories concept is the long
+time-series collection of multiple variables at a single location. All the bottom observatories
+should include sensors necessaries for climate system monitoring such as temperature,
+conductivity (salinity), pressure (depth), turbidity, dissolved oxygen, ocean currents, and
+passive acoustics suitable for all sites and depths. These variables, known as Essential
+Climate Variables (ECV), were defined to support the work of the UN Framework Convention
+on Climate Change (UNFCCC) and the IPCC. Moreover, other variables can be considered,
+such as the remaining ECV and other key chemical variables (e.g. Chl-a, pH, CO2, CH4,
+H2S, Eh, and hydrocarbons). In addition to an oceanographic payload, bottom observatories
+will also carry sensors specific to measurement of the seafloor environment. Biological
+payloads include cameras for visual monitoring of the seafloor (e.g. megafauna,
+phytodetritus input, bioturbation). Measurements of the optical characteristics of the water
+(light transmission, backscatter and fluorescence) are also recommended. Hydrodynamics
+and monitored with current meters and ADCP. Sediment traps can also be deployed from
+bottom observatories monitoring re-suspended as well as allochthonous material.
+Broadband ocean bottom seismometers, flowmeters and methane sensors are used for
+marine geosciences (e.g., seismic waves, gas seepage, etc.). Other sensors include
+hydrophone, sonar, tsunami pressure sensor, hydrophone array, precision range meter for
+crustal movement observations, potentiometer, magnetometer, tiltmeters....
+
+### 2.4.2 Sampling scheme
+Sampling rates of the sensors mainly depend on the temporal variations of the parameters
+that are to measured. However, it is important to consider the duration of the observatory as
+well as the power and data storage availability in order to define the sensor configurations.
+Ideally, fixO3 observatories will have remote communications that will not only allow data
+accessibility but also configuration changes of the sensors.
+
+While the sensor configuration depends on the observatory framework, recommended
+values are as follow:
+
+• A millisecond for seismic parameters
+• High frequency sequences for acoustics (ADCP, passive or active)
+• A fraction of hour for temperature, depth and salinity
+• A fraction of a day for pH and CO2 sensors
+• A fraction of a day for fluorometers
+• A few hours for nitrate sensors
+
+The choices of the sensor configuration must be stated in the deployment document. This
+should include a description of how the chosen configuration will take the appropriate
+measurements for the specific science goals in the observatory site. It will also have a
+technical report on the impact on the duration of the observatory due to data storage and
+power consumption.
+
+### 2.4.3 Sensors validation/calibration
+In the chain of data acquisition, sensor calibration in the field and in the laboratory aims
+primarily at ensuring the measurements' accuracy. Regular, robust, well-documented
+calibration procedures will enhance inter-comparability of long-term data from the same or
+different infrastructures. Sensor calibration should be performed prior to and after
+deployment in order to apply corrections to the acquired data in case of drift of sensors. The
+sensor payload of FixO3 platforms is described in the “Review of the current marine fixed
+instrumentation, D2.2”. According to D2.2, most instruments of FixO3 platforms are used to
+measure temperature, salinity and oxygen. However other parameters such as currents,
+fluorescence, suspended matter, nutrients, seismology parameters, absolute pressure,
+chemical analyses, camera imaging, acoustic sound are successfully measured. Biofouling
+is reported as the most common problem in producing high quality data sets.
+
+The strategy followed and the effort invested in the production of data for each parameter
+depends on the maturity, sensitivity to drift and the technical characteristics of the sensors.
+Overall, standardized methods exist for temperature and salinity sensors. With the exception
+of bio-fouling problems faced by some conductivity sensors, data derived from fixed-point
+observatories are of appropriate quality for many applications for both parameters. It is more
+challenging to acquire accurate measurements of dissolved oxygen and chlorophyll from
+automated sensors. At first, fluorescence, from which chlorophyll concentrations are derived,
+has a complex dependency on environmental conditions and phytoplankton community
+composition. Both artificial and natural calibration references exist but none of them is used
+as a commonly accepted standard. For the dissolved oxygen calibration, the Winkler
+method, which has very good accuracy and precision, is used as the calibration standard. It
+requires laboratory equipment though and in combination with the fact that, at least some of,
+the market’s automated oxygen sensors are prone to drift renders the monitoring of their
+performance challenging.
+
+#### 2.4.3.1 In the lab (biogeochemistry parameters)
+To reduce the costs and maintenance time of the sensors some of the observatory operators
+have established calibration facilities of the “core” parameters measured by fixed-point
+observatories. Best practice recommendations for the calibration of the “core” parameters
+are given below.
+
+**Temperature and conductivity calibration**
+
+Temperature and conductivity calibration is performed by placing the sensors in a
+thermostatic calibration bath filled with seawater. The calibration points are selected
+according to the expected oceanographic range of temperature and salinity. For each
+calibration point the temperature reference is obtained by averaging a number of
+measurements taken with a calibrated Standard Platinum Resistance Thermometer (SPRT).
+The conductivity reference is obtained by inverting the salinity measurement of a water
+sample at each calibration point. The reference temperature is used for the inversion. A
+laboratory salinometer standardized with IAPSO standard seawater is used to obtain the
+reference salinity of the water samples.
+
+Recommendations:
+
+• Sensors should be visually inspected prior to calibration.
+• Real-time monitoring of the conditions of the calibration bath can ensure the bath
+• stability and homogeneity at the calibration points.
+• Sensor handling and storage should follow the recommendations of the
+• manufacturer. Sensor calibration should be performed prior to and after the
+• deployment. The maximum period between two calibrations should not be more than one year.
+• Reference instrumentation should be regularly sent to the certified laboratories or to the manufacturer for calibration.
+• Calibration results should be accompanied by a declaration of uncertainty and information on reference material.
+• The calibration and the deployment history of the sensors should be available for traceability. In the long-term this will provide useful information on the sensor performance and will reduce the risk of failures.
+
+**Chlorophyll calibration**
+
+For the determination of chlorophyll fixed-observatories use optical sensors. Optical sensors
+sense a proxy, the fluorescent part of chlorophyll in the cells. The ratio of fluorescence and
+chlorophyll is variable and complex to determine. Also the response of the instruments to
+reference standards is sensor–specific. A common accepted method in calibrating optical
+chlorophyll sensors does not yet exist. The purpose of calibration of Chl-α fluorometers is to
+provide a reference to which all fluorescence measurements will be related through arbitrary
+fluorescent units. The use of fluorescence standard will ensure traceability. Most importantly
+it will provide comparability between sensors and deployments. Dissolved chemical
+standards, solid standards or algae cultures may be used as primary calibration standards.
+Manufacturer calibration can also be used but the operator should be able to track the
+instrument performance. Cultures should not be used as primary calibration standards
+because their fluorescence to Chl-α ratio varies. A review of standards for calibration of in
+situ fluorometers is given in Earp et al. (2011).
+
+After the calibration the ratio of the fluorescence and the Chl-α may be determined, this is
+the validation process. The purpose of fluorescence validation is to explain the variability of
+fluorescence to Chl-α ratio. The validation process is composed of analysing natural
+phytoplankton samples (or cultures) assuming their optical properties are similar to those of
+the site the sensors operate. Chl-α is extracted form water samples and used as reference.
+Sensor measurements are then adjusted to the Chl-α concentration, usually through linear
+adjustment. Other auxiliary measurements, such as irradiance level or measurements from
+additional fluorescence channels, may be used to improve the fit.
+
+Recommendations:
+
+• Instruments should be cleaned and optically checked before calibration.
+• Instruments should be sent on a regular basis to reference calibration lab or manufacturer for maintenance. Storage and handling should follow manufacturer recommendations.
+• Calibration should take place in constant temperature. Instrumentation used should not cause background fluorescence.
+• The effect of light on measurements should be taken into account. Background light should be minimum. PAR and irradiance sensors are useful to correct such effect in the time series.
+• Keep trace of the procedure and information of reference materials used. The calibration coefficients and the variability of fluorescence to Chl-α ratio should for each sensor should be stored.
+• Linearity of the sensors over the measuring range should be verified.
+
+**Oxygen calibration**
+We address here two types of autonomous sensors for measuring dissolved oxygen,
+electrochemical and optical. The electrochemical sensors, such as SBE43 from Seabird
+Electronics, have high initial accuracy 2% of oxygen saturation and precision 1μmol/l.
+Oxygen measurements change the chemistry of the electrolyte of the sensor and result in a
+slow drift. The operation of optical sensors, such as the Aanderaa optode, is based on the
+fluorescence quenching principle. The response time of the optical sensors is slow
+compared to that of the electrochemical sensors. The advantages of the optical sensors are
+the long-term stability and the high accuracy, ~5μmol/l, provided sufficient time is given to
+equilibrate.
+
+Both types of sensors are calibrated against the Winkler method (Winkler, 1988) that has
+high precision and accuracy (2μmol/l). High accuracy/precision results may be obtained
+following a multi-point calibration protocol. Multi-point calibration requires an
+apparatus/bench capable of creating different DO concentration. Temperature and salinity
+are measured during the calibration experiments. The effect of pressure on the DO sensors
+is not taken into account at present. The level of sophistication of such the benches, which
+are custom made, vary. IFREMER, Mediterranean Institute of Oceanography (CNRS) and
+Max-Planck Institute facilities are some examples of the state of the art facilities for oxygen
+calibration nowadays. Recommendations on specific equipment cannot be given at present.
+In general, the bench used should be thermally insulated and of high stability and
+homogeneity. An easy way of producing DO concentration gradient to perform multi-point
+calibration is to change the saturation of the water by changing its temperature.
+
+The response of the optical sensors to the DO concentration can be linearized (Demas et al.,
+1999) and thus a multi-points calibration has to be performed. It is crucial that the
+temperature sensors be carefully calibrated before the oxygen calibration.
+
+Recommendations:
+
+• Only dedicated staff using specialized equipment should perform the DO calibration.
+• The accuracy of the reference measurements (e.g. Winkler titration) depends strongly on the operator. Inter calibration experiments should be performed to eliminate that factor.
+• Sensors should be visually inspected prior to calibration.
+• The calibration facility should be monitored in real-time to ensure homogeneity and stability at the calibration points.
+• Sufficient time should be given to the calibration facility to settle at the calibration
+points.
+• Instrumentation should be handled and stored according to manufacturer recommendations. Detailed logbooks of calibration experiments should be archived for traceability.
+• If temperature-conductivity sensors are used to monitor the state of the calibrating
+facility, they should have been carefully calibrated.
+• Calibration results should be accompanied by a declaration of uncertainty and
+information on reference material.
+
+Earp, A., Hanson, C. E., Ralph, P. J., Brando, V. E., Allen, S., Baird, M., Clemenson, L.,
+Daniel, P., Dekker, A. G., Fearns, P. R. C. S., Parslow, J., Strutton, P. G., Thompson, P. A.,
+Underwood, M., Weeks, S., and Doblin, M. A.: Review of fluorescent standards for
+calibration of in situ fluorometers: recommendations applied in coastal and ocean observing
+programs, OPTICS EXPRESS, 19, 16768-26782, 2011.
+
+**pH calibration**
+
+Calibration of the pH sensors will be performed ideally by a calibration lab but still by the
+manufacturer. Validation in the lab should be perform to check the calibration and possible
+drift of the measurements for sensors that are stored for a long period of time. The validation
+of pH sensors requires temperature measurements in order to perform correction of the
+recorded data. Sensors may be set up in continuous reading mode with a SBE sensor in a
+Tris buffer #26 solution of a known pH. It is important to let the sensor warm-up and stabilize
+for some time before taking the measurements. Typical values of a SeaFET pH sensor are
+shown in the table below.
+
+Table 2.4.3.1a: SeaFET pH sensor calibration tests
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Figure%202.4.3.1%20a.jpeg)
+
+Recommendations:
+
+• Validation of the sensor should be done with special care of the probe. Special equipment may be needed to keep the probe wet and protected when the protective cap is not on during calibration. 
+• Only dedicated staff using specialized equipment should perform the calibration. However, validation of the sensor should be done in the lab with a known solution.
+• The accuracy of the reference measurements depends strongly on the operator. Special attention should be taken with measuring the temperature and applying the correction factors.
+• Sensors should be visually inspected prior to calibration. For instance, chemical sensors need to be checked for water flow across the sensor.
+• The calibration should be done to avoid extended length of storage time prior to deployment.
+• The sensor should be stored between calibrations according to the manufacturer's recommendation and FixO3 documents. For instance, in order to avoid gel depletion, the probe needs to be stored in a wet cap containing seawater.
+• Instrumentation should be handled and stored according to manufacturer recommendations. Detailed logbooks of calibration experiments should be archived for traceability.
+• Calibration results should be accompanied by a declaration of uncertainty and
+information on reference material.
+
+**Nitrate calibration**
+
+The nitrate sensors such as ISUS or SUNA calibration uses one-point calibration method.
+This involves nitrate calibration standards at various concentrations. Common values are 5,
+10, 20 and 40 μM concentrations prepared using nitrate standard stock of 1000uM and ultra-
+pure deionised water (Milli-Q DIW). The values obtained during these measurements should
+agree within a few percents with the manufacturer’s calibration. Figure 2.4.3.1 a shows an
+example of a ISUS sensor calibrated with the Milli-Q DIW sample for both in-lab and on-
+board bench calibration. It shows values in the range of the Satlantic’s specifications (red
+dots) of 0±2 μM for Milli-Q DIW.
+
+Recommendations:
+
+• The accuracy of the reference measurements depends strongly on the operator. Inter calibration experiments should be performed to eliminate that factor.
+• Sensors should be visually inspected prior to calibration. The optical windows should be clear and clean.
+• The sensor should be stored between calibrations according to the manufacturer's recommendation.
+• Instrumentation should be handled and stored according to manufacturer recommendations. Detailed logbooks of calibration experiments should be archived for traceability.
+• Calibration results should be accompanied by a declaration of uncertainty and
+information on reference material.
+
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Figure%202.4.3.1%20a.jpeg)
+Figure 2.4.3.1 a: An ISUS sensor calibrated with the Milli-Q DIW sample for both in-lab and on-board bench
+calibration.
+
+pCO2 calibrations
+
+To assess seawater carbonate chemistry is challenging because of the complex and not yet
+fully known interrelation between different forms of the carbonate system. The four main
+measurable parameters of the carbonate system are Alkalinity, Dissolved Inorganic Carbon
+(DIC), pH and pCO2 . If two of these parameters are provided along with temperature,
+pressure, total phosphate concentration and total silicate concentration the other two can be
+empirically calculated based on the work done by Lewis and Wallace (1998). To facilitate
+these calculations openly available Excel based software called CO2sys is available on the
+internet and/or as a cell phone application called CO2calc. It should be noted that in
+seawater only a small portion, some %, of the dissolved inorganic carbon is present as CO2
+gas = pCO2 .
+
+For aquatic in situ measurements of pCO2 , four main detection principles have been used:
+
+1. Infrared (NDIR): based on the equilibration of CO 2 gas dissolved in water through a
+gas permeable membrane to an inner air-filled, pumped gas-circuit of the analyzer,
+where the CO 2 concentration is measured optically using non-dispersive infrared
+absorption spectrometry. These sensors often have scrubber that occasionally can
+remove CO 2 . This gives the possibility of obtaining an internal 0 CO 2 reading to
+compensate for detector drift. It also leads to that these sensors consume CO 2
+which implies that good water circulation should be maintained in front of the
+membrane. Manufacturers of these sensors include: HydroCTM/CO 2 , CONTROS
+Systems & Solutions GmbH, www.contros.eu and CO2-ProTM, PSI, www.pro-
+oceanus.com.
+
+2. Colorimetric: based on optical detection of the pH induced color change of the
+indicator solution, which is equilibrated with ambient seawater pCO 2 through a gas-
+permeable membrane. These sensors have to be equipped with a reagent that has
+to be renewed in-between deployments. SAMI pCO2 from www.sunburstsensors.com manufactures these sensor.
+
+3. Foil based optode: CO 2 gas diffuses from the surrounding water into the
+hydrophobic (only gas can pass) pH sensing indicator, where as a consequence the
+pH is modified. The magnitude of pH change is correlated to the pCO 2 level outside
+the membrane. The embedded DLR (Dual Lifetime Referencing) material exhibits a
+pH dependent fluorescence change, which is detected as a phase shift value of
+returning modulated red light. These sensor foils cannot be used in sulfidic waters
+(presence of H 2 S) and should always be kept wet during transport and storage.
+Aanderaa Data Instruments (www.aanderaa.no) manufacturers and sells these type
+of sensors.
+
+4. ISFET based sensor: The principle of pCO 2 measurement using ISFET-pH
+technology is as follows: Both the ISFET-pH electrode and the Cl-ISE reference
+electrode of the pH sensor are sealed in a unit with a gas permeable membrane,
+CO 2 diffuses through, whose inside is filled with an inner electrolyte solution that
+contains a NaCl solution. The pH sensor can measure changes in pCO 2 from
+changes in the pH of the inner solution, which is caused by penetration of CO 2
+through the membrane. These sensors are not yet commercially available.
+
+5. Solid-state electrolyte cell: Measures partial pressure of CO 2 gas in a gas mixture,
+which is equilibrated with the water outside the gas permeable membrane.
+Detection is based on solid-state electrolyte cell. This is a relatively new technology
+that is in development by e.g. http://www.franatech.com/index.html.
+
+There is no absolute reference method for pCO2 which makes calibrations of such sensors
+difficult.
+
+One method is to use constant bubbling with gas mixtures with known concentrations of
+pCO2 . All sensors are affected by temperature changes therefore for sensors to be accurate
+the calibrations should be done at multiple temperatures. The gas bubbling method is
+relatively robust but since it takes long time for the bubbled seawater to reach equilibrium
+these calibrations can take many days. If reference sensors could be included in the
+calibrations system, just like it is done in some of the O 2 calibration facilities, the calibration
+procedures could be speeded up considerably. There are on-going trials to use Cavity Ring-
+Down Spectroscopy instruments normally used in atmospheric measurements as a
+reference during calibrations.
+
+Another calibration method is based on changing the pH. A small pH change will lead to a
+significant change in pCO 2 which can be calculated with CO2sys and used as a reference
+point. Difficulties with this method is again the time for equilibration, the risk of contamination
+from the atmosphere and that the pH determination will have to be very accurate.
+
+#### 2.4.3.2 In the field
+The sensors should be calibrated against the ship CTD when possible. The salinity, oxygen
+and chlorophyll fluorescence could be calibrated against Niskin bottles. The samples could
+be analysed during the cruise or in the lab but it is important to take and label them correctly.
+Ideally, this calibration must be done before and after the deployment. It is critical to find the
+correction of the sensor after deployment - especially for long deployments - because of the
+changes of the sensor during the deployment including sensitivity drift and biofouling effects.
+In order to account for the status of the sensor during the deployment, the recovered
+sensors must be calibrated before cleaning the fouling. They must be installed at the same
+height in the CTD frame with a good calibrated sensor to be compared with (e.g. SBE37
+ODO sensors are usually adjusted through a dedicated CTD-rosette cast at 1000m depth
+during 30min).
+
+**Nitrate calibration**
+It is recommended to calibrate the sensor previous to a deployment using a CTD cast. The
+nitrate sensor can be set in continuous mode at the frame and record values internally for
+the trial duration. Measurements should be calibrated against Total Oxidised Nitrogen
+measurements (TON = NO 3- + NO 2- ) from the Niskin bottles sampled at various discrete
+depths, according to the deployment depths. For PAP1 observatory, typical calibration
+depths are 5, 10, 20, 30, 40, 50, 60, 80, 100, 150 and 200 m.
+Configuration of the sensor involves the sampling mode and rate and logging options. The
+values should consider the duration of the deployment and the life of the battery that is used
+to power the sensor.
+
+**CO 2 calibration and configuration, FixO3 pCO 2 sensor inter-comparisons**
+One goal in FixO3 is to perform a longer deep-water pCO 2 sensor inter-comparison of the
+two technologies, pCO 2 optodes and ISFET based sensors, that can handle high pressure
+without special modifications. This work was started in June 2016 by deploying a mooring, at
+2500 m at the IFREMER Antares site. This mooring carried an Aanderaa SeaGuard multi-
+sensor platform with a pCO 2 optode included, and two ISFET based pCO 2 sensors from
+Tokyo University.
+
+Before this deep-water deployment a pre-evaluation was carried out in the form of a two-
+month inter-comparative deployment at shallow water at the cabled Koljoefjord observatory,
+operated since 2011 by the University of Gothenburg, on the West Coast of Sweden
+(http://koljofjord.cmb.gu.se). FixO3 deals with underwater platforms hence we did not include
+any technologies that are limited to deployments from surface platforms (buoys and land
+based stations).
+
+Overall the deployment included 14 different pH and pCO 2 sensors. The table below lists
+and compares the pCO 2 sensors that took part in this test. In the figure below the mooring
+frame that carried the sensors is described and further below some examples of results are
+given. A detailed report comparing the different sensors with reference data is available as a
+separate FixO3 report (contact Anders Tengberg, anderste@chem.gu.se).
+
+To summarize the test for the pCO 2 sensors, there was important fouling of the frame at the
+end of the deployment, which affected the sensors that were not equipped with antifouling
+protection. Due to power cuts there was gaps in the data from some of the more power
+hungry sensors that were dependent on power from land. Before fouling affected the
+sensors they all displayed similar relative variations in this dynamic environment with natural
+pCO 2 oscillations from about 200-500 μatm (se data examples below).
+
+None of the sensors was consistently agreeing with the reference data that was obtained
+from frequent water samples during the deployment (se data examples below). Therefore, it
+is not possible to judge which sensor(s) were the most accurate in absolute terms. The NDIR
+based sensors had better initial calibrations but when the Optodes and ISFET sensors
+where adjusted with the first reference value they gave similar dynamic changes and noise
+level (precision).
+
+Sensors with pumps, two NDIR sensors from PSI, can normally not be sampled with the
+same frequency as the other sensors and the readings from the pumped sensors seems
+reflect a larger water volume since water is drawn from the surroundings. This was more
+visible at the end of the deployment when the un-pumped sensors were more affected by
+local fouling on sensors and the mooring frame.
+
+The response time of the tested sensors is relatively slow, t 63 around 5-6 minutes which
+makes them challenging to use in applications where a fast response is required (e.g. for
+profiling).
+
+Power consumption can be a serious impediment to longer deployments if reliable land
+power is not available. The pCO 2 and ISFET sensors consume about 100 times less power
+than the other technologies.
+
+Table 2.4.3.2a pCO 2 Instruments used during the Koljo Fjord inter-comparison study
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Table%202.4.3.2a.jpg)
+* Cu tape normally used in other deployments for antifouling protectio
+
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Fig.2.4.3.2a.jpeg)
+Fig.2.4.3.2a. The FixO node with the sensors after assembling.
+
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Fig.2.4.3.2b.jpeg)
+Fig.2.4.3.2b. Overview of pCO 2 data recorded with CONTROS HydroCTM.
+
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_2/Fig.2.4.3.2c.jpeg)
+Fig.2.4.3.2c. Overview of pCO 2 data recorded with Aanderaa pCO 2 optodes. The insert is a blow-up of data from
+the first part of the measurement campaign.
+
+
 # 5: Quality control procedures and data correction (CNRS,GEOMAR)
 
 The primary objective of any ocean observing infrastructure is the acquisition of sensor data

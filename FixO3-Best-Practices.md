@@ -334,7 +334,7 @@ have established calibration facilities of the “core” parameters measured by
 observatories. Best practice recommendations for the calibration of the “core” parameters
 are given below.
 
-**Temperature and conductivity calibration**
+#### **Temperature and conductivity calibration**
 
 Temperature and conductivity calibration is performed by placing the sensors in a
 thermostatic calibration bath filled with seawater. The calibration points are selected
@@ -358,7 +358,7 @@ Recommendations:
 * Calibration results should be accompanied by a declaration of uncertainty and information on reference material.
 * The calibration and the deployment history of the sensors should be available for traceability. In the long-term this will provide useful information on the sensor performance and will reduce the risk of failures.
 
-**Chlorophyll calibration**
+#### **Chlorophyll calibration**
 
 For the determination of chlorophyll fixed-observatories use optical sensors. Optical sensors
 sense a proxy, the fluorescent part of chlorophyll in the cells. The ratio of fluorescence and
@@ -392,7 +392,7 @@ Recommendations:
 * Keep trace of the procedure and information of reference materials used. The calibration coefficients and the variability of fluorescence to Chl-α ratio should for each sensor should be stored.
 * Linearity of the sensors over the measuring range should be verified.
 
-**Oxygen calibration**
+#### **Oxygen calibration**
 We address here two types of autonomous sensors for measuring dissolved oxygen,
 electrochemical and optical. The electrochemical sensors, such as SBE43 from Seabird
 Electronics, have high initial accuracy 2% of oxygen saturation and precision 1μmol/l.
@@ -440,7 +440,7 @@ Underwood, M., Weeks, S., and Doblin, M. A.: Review of fluorescent standards for
 calibration of in situ fluorometers: recommendations applied in coastal and ocean observing
 programs, OPTICS EXPRESS, 19, 16768-26782, 2011.
 
-**pH calibration**
+#### **pH calibration**
 
 Calibration of the pH sensors will be performed ideally by a calibration lab but still by the
 manufacturer. Validation in the lab should be perform to check the calibration and possible
@@ -466,7 +466,7 @@ Recommendations:
 * Calibration results should be accompanied by a declaration of uncertainty and
 information on reference material.
 
-**Nitrate calibration**
+#### **Nitrate calibration**
 
 The nitrate sensors such as ISUS or SUNA calibration uses one-point calibration method.
 This involves nitrate calibration standards at various concentrations. Common values are 5,
@@ -490,7 +490,7 @@ information on reference material.
 Figure 2.4.3.1 a: An ISUS sensor calibrated with the Milli-Q DIW sample for both in-lab and on-board bench
 calibration.
 
-pCO2 calibrations
+#### pCO2 calibrations
 
 To assess seawater carbonate chemistry is challenging because of the complex and not yet
 fully known interrelation between different forms of the carbonate system. The four main

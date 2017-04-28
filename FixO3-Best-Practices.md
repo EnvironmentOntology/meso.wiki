@@ -42,7 +42,7 @@ vessel are:
 * broken or damaged parts and components
 * mooring line rope or cable mooring line components
 * shackle axis and tapered pins.
-* mooring line anchoring system
+** mooring line anchoring system
 
 • Checking and testing the functionality of all the components and subsystems
 • Applying antifouling coatings on the parts in contact with seawater.

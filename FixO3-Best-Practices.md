@@ -35,14 +35,14 @@ vessel are:
 * Replace by the spare platform or
 * Check and replace if necessary:
 * * power related components (power line, batteries, solar panels, etc.)
-* cabling or connectors
-* station telemetry modules (antennae, positioning systems, etc.)
-* navigation lights, radar reflectors, etc.
-* sensors (specific procedures regarding sensors in the following paragraph)
-* broken or damaged parts and components
-* mooring line rope or cable mooring line components
-* shackle axis and tapered pins.
-** mooring line anchoring system
+* * cabling or connectors
+* * station telemetry modules (antennae, positioning systems, etc.)
+* * navigation lights, radar reflectors, etc.
+* * sensors (specific procedures regarding sensors in the following paragraph)
+* * broken or damaged parts and components
+* * mooring line rope or cable mooring line components
+* * shackle axis and tapered pins.
+* * mooring line anchoring system
 
 • Checking and testing the functionality of all the components and subsystems
 • Applying antifouling coatings on the parts in contact with seawater.
@@ -54,18 +54,18 @@ vessel are:
 Recommended maintenance procedures that can take place on site with an ROV (or
 divers in shallow areas) for seabed observatories:
 
-* Data downloading with underwater wireless connection
-* Visual inspection of the seabed stations
-* Connection of replaced instruments or new instruments
-* Connection of new battery packs
-* Removal and deployment of associated autonomous instruments (OBSs,temperature loggers, landers, etc.)
-* Complete check of the connection to shore by a communication between the ROV team onboard the ship and the onshore remote maintenance team
+* * Data downloading with underwater wireless connection
+* * Visual inspection of the seabed stations
+* * Connection of replaced instruments or new instruments
+* * Connection of new battery packs
+* * Removal and deployment of associated autonomous instruments (OBSs,temperature loggers, landers, etc.)
+* * Complete check of the connection to shore by a communication between the ROV team onboard the ship and the onshore remote maintenance team
 
-• Checking and testing the:
-* release system of mooring lines and standalone nodes
-* underwater communication systems (acoustic modems, inductive modems)
+* Checking and testing the:
+* * release system of mooring lines and standalone nodes
+* * underwater communication systems (acoustic modems, inductive modems)
 
-• Applying antifouling and anti-corrosion coatings and anodes (discussed in greater extend in following paragraphs)
+* Applying antifouling and anti-corrosion coatings and anodes (discussed in greater extend in following paragraphs)
 
 ### 2.1.2 Maintenance on land
 Station recovery and subsequent maintenance procedures carried out on land have the

@@ -68,8 +68,7 @@ the use of climatology dataset near the fixed stations is also possible under st
 conditions (e.g. deep waters, no mixing zone, and low concentration level).
 
 Table 5.2a Sensors capacity in the FixO3 stations network
-
-
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_5/Table%205.2a.jpg)
 
 ### 5.2.1 Oxygen data correction
 Today, thanks to the Argo community efforts, oxygen qualification from optical sensors
@@ -112,10 +111,10 @@ Since 2012, Aanderaa (XYLEM) performs a multipoint calibration method for the ne
 in order to improve accuracy of Ci and DOXY precision (40 calibration points). However,
 after some tests, an offset of oxygen is still observed.
 
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_5/Figure%205.2.1%20a.jpeg)
 
 Figure 5.2.1 a: Oxygen measurements through optodes 4330 mounted on Argo floats. The line colors represent
-the different floats deployed over 3 days in pool for testing. The dots represent the Winkler in situ sampling. The
-mean difference between optodes on floats and Winkler values ranged around 5-12 μmol/L.
+the different floats deployed over 3 days in pool for testing. The dots represent the Winkler in situ sampling. The mean difference between optodes on floats and Winkler values ranged around 5-12 μmol/L.
 
 Once the optode measurements have been done, it is recommended to proceed to some
 corrections. Two methods are usually proposed:
@@ -131,12 +130,15 @@ The second method proposed here is easier and any modifications of calibration c
 are necessary. However, a large amount of in situ or climatology data is required to
 guarantee the robustness of the optode correction.
 
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_5/Figure%205.2.1%20b.jpeg)
+
 Figure 5.2.1 b: Example of polynomial fitting model used to adjust the calibration coefficient of optode (left panel).
 To perform this adjustment in situ profile at the deployment is needed (right panel)
 
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_5/Figure%205.2.1%20c.jpeg)
+
 Figure 5.2.1 c: Oxygen saturation measured from optode (floats) compared to oxygen climatology dataset from
 Takeshita et al. 2013 (WOA climatology comparison is not working in high latitudes areas).
-
 
 ### 5.2.2 Nitrate data correction
 
@@ -179,6 +181,8 @@ ESW(λ,Tis,P) = ESW(λ,Tis,P)x [1−0.02 x P/1000]
 The SUNA sensor still undergo offset and temporal drift which can be corrected by
 comparing with climatological values at depth (http://www.seasiderendezvous.eu)
 
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_5/Figure%205.2.2%20a.jpeg)
+
 Figure 5.2.2 a.: Example of nitrate measurements from Argo float in the NW Mediterranean Sea (lovbio068d) at
 cycle 73 (15 March 2015). The black line represents the raw data transmitted in real-time (RT). The blue line, the
 nitrate adjusted in RT (offset correction) and finally the red line the nitrate adjusted in delayed mode (pressure,
@@ -220,6 +224,8 @@ calibration figure below (example from Atamanchuk et al., 2014) pCO2 optodes, ju
 68other optodes, does not have a linear response with respect to solute concentration and
 temperature. For field correction, if a multipoint calibration has been performed, the whole
 calibration plane can however be moved up or down using just one reference point.
+
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_5/Figure%205.2.3a.jpeg)
 
 Figure 5.2.3a: Typical multipoint calibration curve for pCO2 optode from Atamanchuk et al. (2014). For field
 adjustments the whole plane can be moved up or down using just one/some reference points.
@@ -282,6 +288,9 @@ physical and biogeochemical data obtained from autonomous sensors. These methods
 be used as Best Practices methods to correct bias observed in FixO3 data moorings.
 
 Table 5.2.4 Summary of correction methods used nowadays for physical and biogeochemical parameters
+
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_5/Table%205.2.4%201.jpg)
+![](https://github.com/EnvironmentOntology/meso/blob/master/images/section_5/Table%205.2.4%202.jpg)
 
 Finally, pH and pCO2 data from recent sensors (CONTROS, Aanderaa, Seafet, ...) are
 evoked but the quality control procedures are not ready to be proposed as best practices
